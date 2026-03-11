@@ -12,6 +12,7 @@
   "dependencies": {
     "@tanstack/react-router": "^1.166.7",
     "@tanstack/router-plugin": "^1.166.7",
+    "@vercel/functions": "^3.4.3",
     "framer-motion": "^12.35.2",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
